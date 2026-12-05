@@ -26,5 +26,5 @@
 - [SIGMETRICS 2027](https://www.sigmetrics.org/sigmetrics2027/)
     - deadline: January 4, 2027 23:59 AoE (abstract registration)
 
-- [SIGMETRICS 2026 accepted teleop papers](https://conferences.sigcomm.org/sigcomm/2026/)
+- [SIGMETRICS 2026 accepted teleop papers](https://www.sigmetrics.org/sigmetrics2026/accepted.html)
     - [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality](https://dl.acm.org/doi/pdf/10.1145/3805643)
