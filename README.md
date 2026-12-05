@@ -5,7 +5,7 @@
     - deadline: January 8, 2027, at 23:59 PST
 
 - [IROS 2027](https://2027.ieee-iros.org/)
-    - deadline: Mar 1, 2027
+    - deadline: March 1, 2027
 
 - [CASE 2027](https://2027.ieeecase.org/)
     - deadline: March 1, 2027 (full paper)
@@ -23,5 +23,8 @@
     - paper2
 
 ### ACM SIGMETRICS 
+- [SIGMETRICS 2027](https://www.sigmetrics.org/sigmetrics2027/)
+    - deadline: January 4, 2027 23:59 AoE (abstract registration)
+
 - [SIGMETRICS 2026 accepted teleop papers](https://conferences.sigcomm.org/sigcomm/2026/)
     - [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality](https://dl.acm.org/doi/pdf/10.1145/3805643)
