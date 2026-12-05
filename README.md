@@ -13,7 +13,10 @@
 - [ICRA 2026 accepted teleop papers](https://ras.papercept.net/conferences/conferences/ICRA26/program/ICRA26_KeywordIndexWeb.html#T)
     - [PAPRLE (Plug-And-Play Robotic Limb Environment):A Modular Ecosystem for Robotic Limbs](https://arxiv.org/pdf/2507.05555)
         - An arm suited for tabletop tasks is limited for reaching dishes in the sink and place it in the dishwasher.
-    - paper2
+    - [Switchable Neural Teleoperation](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11696720)
+        - Shared autonomy between pure teleoperation and fully autonomous control:
+            - Operator navigates coarse, long-horizon portions of a task,
+            - Hands control to execute precise finger motions.
 
 - [IROS 2026 accepted teleop papers](https://2026.ieee-iros.org/program/paper-index/?q=teleoperation)
     - paper1
@@ -29,8 +32,9 @@
 
 - [SIGMETRICS 2026 accepted teleop papers](https://www.sigmetrics.org/sigmetrics2026/accepted.html)
     - [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality](https://dl.acm.org/doi/pdf/10.1145/3805643)
-        - Both sides wait for network updates to maintain states consistency; Every user action requires a complete round-trip communication
-            - Robot cannot move without receiving user poses; 
+        - Both sides wait for network updates to maintain states consistency
+            - Robot cannot move without receiving user poses
             - XR cannot update without the robot’s feedback
+            - Every user action requires a complete round-trip communication
         - Network delay, bandwidth fluctuation, missing and out-of-order packages slow or fail tasks
             - Robot can’t keep up with user motion speed and complexity
