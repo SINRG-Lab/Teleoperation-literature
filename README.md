@@ -1,17 +1,19 @@
 # <h1 align="center">Teleoperation Exploration</h1>
 
-## Modularly pair operator and robot types at the same workstation
+### Modularly pair operator and robot types at the same workstation
+---
 - [PAPRLE (Plug-And-Play Robotic Limb Environment):A Modular Ecosystem for Robotic Limbs [ICRA'26]](https://arxiv.org/pdf/2507.05555)
 
 
-## Shared autonomy: Operator (coarse long-horizon) -- Robot (precise execution)
+### Shared autonomy: Operator (coarse long-horizon) -- Robot (precise execution)
+---
 - [Switchable Neural Teleoperation [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11696720)
 
 
-## Network condition induced synchronization mismatch
+### Network condition induced synchronization mismatch
+---
 - [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality [ICRA'26]](https://dl.acm.org/doi/pdf/10.1145/3805643)
 
-## Conferences
 
 ### IEEE RAS (Robotics & Automation Society)
 - [ICRA 2027](https://2027.ieee-icra.org/)
