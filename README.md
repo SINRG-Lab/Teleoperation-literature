@@ -2,7 +2,7 @@
 
 ### Modularly pair operator and robot types at the same workstation
 ---
-- [PAPRLE (Plug-And-Play Robotic Limb Environment):A Modular Ecosystem for Robotic Limbs [ICRA'26]](https://arxiv.org/pdf/2507.05555)
+- [PAPRLE (Plug-And-Play Robotic Limb Environment): A Modular Ecosystem for Robotic Limbs [ICRA'26]](https://arxiv.org/pdf/2507.05555)
 
 
 ### Shared autonomy: Operator (coarse long-horizon) -- Robot (precise execution)
@@ -16,6 +16,7 @@
 
 
 ### IEEE RAS (Robotics & Automation Society)
+---
 - [ICRA 2027](https://2027.ieee-icra.org/)
     - deadline: January 8, 2027, at 23:59 PST
 
@@ -42,6 +43,7 @@
     - paper2
 
 ### ACM SIGMETRICS 
+---
 - [SIGMETRICS 2027](https://www.sigmetrics.org/sigmetrics2027/)
     - deadline: January 4, 2027 23:59 AoE (abstract registration)
 
