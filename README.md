@@ -5,14 +5,27 @@
 - [PAPRLE (Plug-And-Play Robotic Limb Environment): A Modular Ecosystem for Robotic Limbs [ICRA'26]](https://arxiv.org/pdf/2507.05555)
 
 
-### Shared autonomy: Operator (coarse long-horizon) -- Robot (precise execution)
+### Shared Autonomy between operator and robot
 ---
 - [Switchable Neural Teleoperation [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11696720)
+- [A Model Predictive Control Approach to Blending in Shared Control [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11695704)
 
 
 ### Network condition induced synchronization mismatch
 ---
 - [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality [ICRA'26]](https://dl.acm.org/doi/pdf/10.1145/3805643)
+
+
+### Telehealth
+---
+- [An Anatomy-Aware Shared Control Approach for Assisted  Teleoperation of Lung Ultrasound Examinations [ICRA'26]](https://arxiv.org/pdf/2409.17395)
+
+
+
+### Haptic / Dexterous Hands
+---
+
+
 
 
 ### IEEE RAS (Robotics & Automation Society)
@@ -29,10 +42,23 @@
 - [ICRA 2026 accepted teleop papers](https://ras.papercept.net/conferences/conferences/ICRA26/program/ICRA26_KeywordIndexWeb.html#T)
     - [PAPRLE (Plug-And-Play Robotic Limb Environment):A Modular Ecosystem for Robotic Limbs](https://arxiv.org/pdf/2507.05555)
         - An arm suited for tabletop tasks is limited for reaching dishes in the sink and place it in the dishwasher.
+
     - [Switchable Neural Teleoperation](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11696720)
         - Shared autonomy between pure teleoperation and fully autonomous control:
             - Operator navigates coarse, long-horizon portions of a task,
             - Hands control to execute precise finger motions.
+            
+    - [An Anatomy-Aware Shared Control Approach for Assisted Teleoperation of Lung Ultrasound Examinations](https://arxiv.org/pdf/2409.17395)
+        - Lung Ultrasound (LUS): standard RGB + Haptic is not enough.
+            - RGB: external cam can be occluded by the robot; ego cam is too close to the patient.
+            - haptic: in practice, still hard to distinguish bone / soft tissue.
+        - Propose a 3D model of anatomical human body to guide the operator to place the probe.
+
+    - [A Model Predictive Control Approach to Blending in Shared Control](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11695704)
+        - Shared Control: blending algorithms that combine human control inputs and (pre)planned trajectories.
+        - Conventional blending techniques do NOT guarantee motion feasibility nor decision optimality.
+        - Propose a constrained optimal control method.
+
 
 - [IROS 2026 accepted teleop papers](https://2026.ieee-iros.org/program/paper-index/?q=teleoperation)
     - paper1
