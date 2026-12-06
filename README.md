@@ -1,11 +1,12 @@
 # <h1 align="center">Teleoperation Exploration</h1>
 
-### Modularly pair operator and robot types at the same workstation
+### Hardware-Agnostic Teleoperation Frameworks
 ---
 - [PAPRLE (Plug-And-Play Robotic Limb Environment): A Modular Ecosystem for Robotic Limbs [ICRA'26]](https://arxiv.org/pdf/2507.05555)
+- [UTTG: A Universal Teleoperation Framework via Online Trajectory Generation [ICRA'26]](https://arxiv.org/pdf/2504.19736)
 
 
-### Shared Autonomy between operator and robot
+### Shared Autonomy: Balancing Human Control and Robot Intelligence
 ---
 - [Switchable Neural Teleoperation [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11696720)
 - [A Model Predictive Control Approach to Blending in Shared Control [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11695704)
@@ -41,23 +42,46 @@
 
 - [ICRA 2026 accepted teleop papers](https://ras.papercept.net/conferences/conferences/ICRA26/program/ICRA26_KeywordIndexWeb.html#T)
     - [PAPRLE (Plug-And-Play Robotic Limb Environment):A Modular Ecosystem for Robotic Limbs](https://arxiv.org/pdf/2507.05555)
-        - An arm suited for tabletop tasks is limited for reaching dishes in the sink and place it in the dishwasher.
+        - Limitation: 
+            -  An arm suited for tabletop tasks is limited for reaching dishes in the sink and place it in the dishwasher.
+        - Solution: 
+            - Modularly pair operator and robot types at the same workstation
 
     - [Switchable Neural Teleoperation](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11696720)
-        - Shared autonomy between pure teleoperation and fully autonomous control:
-            - Operator navigates coarse, long-horizon portions of a task,
-            - Hands control to execute precise finger motions.
+        - Limitation:
+            - Morphology gaps; control latency; limited perceptual feedback
+        - Solution:
+            - Shared autonomy between pure teleoperation and fully autonomous control:
+                - Operator navigates coarse, long-horizon portions of a task,
+                - Hands control to execute precise finger motions.
             
     - [An Anatomy-Aware Shared Control Approach for Assisted Teleoperation of Lung Ultrasound Examinations](https://arxiv.org/pdf/2409.17395)
-        - Lung Ultrasound (LUS): standard RGB + Haptic is not enough.
+        - Limitation: 
+            - Lung Ultrasound (LUS): standard RGB + Haptic is not enough.
             - RGB: external cam can be occluded by the robot; ego cam is too close to the patient.
             - haptic: in practice, still hard to distinguish bone / soft tissue.
-        - Propose a 3D model of anatomical human body to guide the operator to place the probe.
+        - Solution: 
+            - a 3D model of anatomical human body to guide the operator to place the probe.
 
     - [A Model Predictive Control Approach to Blending in Shared Control](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11695704)
-        - Shared Control: blending algorithms that combine human control inputs and (pre)planned trajectories.
-        - Conventional blending techniques do NOT guarantee motion feasibility nor decision optimality.
-        - Propose a constrained optimal control method.
+        - Limitation:
+            - abrupt shitfs in control authority that introduce dynamic transients
+            - discontinuities in the assistance command affecting the robot motion
+            - inability to guarantee compliance with system constrains post blending
+            - direct transmission of stochasitc, high-frequency signals from the human input motion
+            - Conventional blending techniques do NOT guarantee motion feasibility nor decision optimality.
+        - Solution:
+            - Shared Control: blending algorithms that combine human control inputs and (pre)planned trajectories.
+            - Propose a constrained optimal control method.
+    
+    - [UTTG: A Universal Teleoperation Framework via Online Trajectory Generation](https://arxiv.org/pdf/2504.19736)
+        - Limitation: 
+            - Hardware-specific accessory kits require complicated fabrication 
+            - Learning-based methods map human input trajectories to robot motion commands require platform-specific simulation, training, and parameter tuning.
+            - Control frequency mismatch between human input devices (10–50 Hz) and robot controllers (200–1000 Hz)
+        - Solution:
+            - Standardized I/O interfaces with automatic URDF  configuration tool enable plug-and-play teleoperation across robotic platforms.
+            - Online trajectory generation using cubic spline interpolation.
 
 
 - [IROS 2026 accepted teleop papers](https://2026.ieee-iros.org/program/paper-index/?q=teleoperation)
@@ -75,9 +99,15 @@
 
 - [SIGMETRICS 2026 accepted teleop papers](https://www.sigmetrics.org/sigmetrics2026/accepted.html)
     - [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality](https://dl.acm.org/doi/pdf/10.1145/3805643)
-        - Both sides wait for network updates to maintain states consistency
-            - Robot cannot move without receiving user poses
-            - XR cannot update without the robot’s feedback
-            - Every user action requires a complete round-trip communication
-        - Network delay, bandwidth fluctuation, missing and out-of-order packages slow or fail tasks
-            - Robot can’t keep up with user motion speed and complexity
+        - Limitation: 
+            - Both sides wait for network updates to maintain states consistency
+                - Robot cannot move without receiving user poses
+                - XR cannot update without the robot’s feedback
+                - Every user action requires a complete round-trip communication
+            - Network delay, bandwidth fluctuation, missing and out-of-order packages slow or fail tasks
+                - Robot can’t keep up with user motion speed and complexity
+        - Solution:
+            - Dynamically adjusts the input sizes & contents based on observed latency; 
+            - Reconstruct delayed or missing information using sensing and prior information
+            - Interpolate user motion gap on robot side; 
+            - correct robot states, adjust robot commands based on user motion
