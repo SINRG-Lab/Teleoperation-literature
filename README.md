@@ -1,9 +1,11 @@
 # <h1 align="center">Teleoperation Exploration</h1>
 
+
 ### Hardware-Agnostic Teleoperation Frameworks
 ---
 - [PAPRLE (Plug-And-Play Robotic Limb Environment): A Modular Ecosystem for Robotic Limbs [ICRA'26]](https://arxiv.org/pdf/2507.05555)
 - [UTTG: A Universal Teleoperation Framework via Online Trajectory Generation [ICRA'26]](https://arxiv.org/pdf/2504.19736)
+
 
 
 ### Shared Autonomy: Balancing Human Control and Robot Intelligence
@@ -12,20 +14,23 @@
 - [A Model Predictive Control Approach to Blending in Shared Control [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11695704)
 
 
+
 ### Network condition induced synchronization mismatch
 ---
 - [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality [ICRA'26]](https://dl.acm.org/doi/pdf/10.1145/3805643)
 
 
+
 ### Telehealth
 ---
 - [An Anatomy-Aware Shared Control Approach for Assisted  Teleoperation of Lung Ultrasound Examinations [ICRA'26]](https://arxiv.org/pdf/2409.17395)
+- [Measurement and Potential Field-Based Patient Modelling for Model-Mediated Tele-ultrasound [ICRA'26]](https://arxiv.org/pdf/2509.15325)
 
 
 
-### Haptic / Dexterous Hands
+### Haptic feedback on stiffness / Dexterous Hands
 ---
-
+- [Haptic Stiffness Perception Using Hand Exoskeletons in Tactile Robotic Telemanipulation [ICRA'26]](https://arxiv.org/pdf/2412.02613)
 
 
 
@@ -82,6 +87,22 @@
         - Solution:
             - Standardized I/O interfaces with automatic URDF  configuration tool enable plug-and-play teleoperation across robotic platforms.
             - Online trajectory generation using cubic spline interpolation.
+    
+    - [Measurement and Potential Field-Based Patient Modelling for Model-Mediated Tele-ultrasound](https://arxiv.org/pdf/2509.15325)
+        - Limitation:
+            - Large time delay make direct haptic force feedback impractical
+            - Current Model-Mediated Teleop (MMT) did not capture spatial variations of the physical properties.
+        - Solution:
+            - MMT for abdominal ultrasound that incorporates measured position, forces, and torques to estimate different body stiffness.
+
+    - [Haptic Stiffness Perception Using Hand Exoskeletons in Tactile Robotic Telemanipulation [ICRA'26]](https://arxiv.org/pdf/2412.02613)
+        - **Mind-Blowing: Telemanipulation; perceiving the physical properties (determine if a tissue contains a tumor or strawberry is ripe)**
+        - Limitation:
+            - haptic feedback is used for object recognition, charactertistics assessment
+            - But on studies have explored human wearing hand exoskeletons to perceive the stiffness of remote objects relying solely on remote tactile sensing and kinesthetic haptic feedback.
+        - Solution:
+            - Bilateral telemanipulation setup with kinesthetic haptic feedback using exoskeletal glove.
+
 
 
 - [IROS 2026 accepted teleop papers](https://2026.ieee-iros.org/program/paper-index/?q=teleoperation)
@@ -91,6 +112,8 @@
 - [CASE 2026 accepted teleop papers](https://ras.papercept.net/conferences/scripts/rtf/CASE26_KeywordIndexWeb.html#T)
     - paper1
     - paper2
+
+
 
 ### ACM SIGMETRICS 
 ---
