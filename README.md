@@ -1,10 +1,15 @@
 # <h1 align="center">Teleoperation Exploration</h1>
 
 
-### Hardware-Agnostic Teleoperation Frameworks
+### Human-Robot Motion Retargeting
 ---
-- [PAPRLE (Plug-And-Play Robotic Limb Environment): A Modular Ecosystem for Robotic Limbs [ICRA'26]](https://arxiv.org/pdf/2507.05555)
-- [UTTG: A Universal Teleoperation Framework via Online Trajectory Generation [ICRA'26]](https://arxiv.org/pdf/2504.19736)
+- *[DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control](https://arxiv.org/pdf/2607.05883)
+
+
+
+### Network condition induced synchronization mismatch
+---
+- [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality [ICRA'26]](https://dl.acm.org/doi/pdf/10.1145/3805643)
 
 
 
@@ -15,9 +20,10 @@
 
 
 
-### Network condition induced synchronization mismatch
+### Hardware-Agnostic Teleoperation Frameworks
 ---
-- [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality [ICRA'26]](https://dl.acm.org/doi/pdf/10.1145/3805643)
+- [PAPRLE (Plug-And-Play Robotic Limb Environment): A Modular Ecosystem for Robotic Limbs [ICRA'26]](https://arxiv.org/pdf/2507.05555)
+- [UTTG: A Universal Teleoperation Framework via Online Trajectory Generation [ICRA'26]](https://arxiv.org/pdf/2504.19736)
 
 
 
@@ -25,24 +31,19 @@
 ---
 - [An Anatomy-Aware Shared Control Approach for Assisted  Teleoperation of Lung Ultrasound Examinations [ICRA'26]](https://arxiv.org/pdf/2409.17395)
 - [Measurement and Potential Field-Based Patient Modelling for Model-Mediated Tele-ultrasound [ICRA'26]](https://arxiv.org/pdf/2509.15325)
-- [A Teleoperated Control for Robot-Aided Percutaneous Surgery: An Application to Needle Insertion in Nephrolithotomy](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11181145)
+- [A Teleoperated Control for Robot-Aided Percutaneous Surgery: An Application to Needle Insertion in Nephrolithotomy [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11181145)
 
 
 
 ### Haptic feedback on stiffness
 ---
-- [Haptic Stiffness Perception Using Hand Exoskeletons in Tactile Robotic Telemanipulation [ICRA'26]](https://arxiv.org/pdf/2412.02613)
+- *[Haptic Stiffness Perception Using Hand Exoskeletons in Tactile Robotic Telemanipulation [ICRA'26]](https://arxiv.org/pdf/2412.02613)
 
 
 
 ### Dexterous Hands 
 ---
 - [Learning to Design Soft Hands using Reward Models [ICRA'26]](https://arxiv.org/pdf/2510.17086)
-
-
-
-### Human-Robot Motion Mirroring
----
 
 
 
@@ -121,6 +122,19 @@
             - Engineers often rely on intuition or costly trai-and-error iterations.
         - Solution:
             - A framework for learning to design soft robotic hands using a reward model.
+    
+    - [DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control](https://arxiv.org/pdf/2607.05883)
+        - Limitation:
+            - Generalization: existing retargeting methods typically rely on paired human–robot datasets to train supervised mapping models, adding a new robot platform requires the collection of additional paired data.
+            - Current hand teleoperation fail to provide adaptive grasping for diverse objects.
+        - Solution:
+            - A unified teleoperation system that enables efficient cross-platform retargeting while supporting adaptive grasping for dexterous manipulation.
+            
+    
+    - [A Teleoperated Control for Robot-Aided Percutaneous Surgery: An Application to Needle Insertion in Nephrolithotomy](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11181145)
+        - Limitation:
+        - Solution:
+
 
 
 - [IROS 2026 accepted teleop papers](https://2026.ieee-iros.org/program/paper-index/?q=teleoperation)
