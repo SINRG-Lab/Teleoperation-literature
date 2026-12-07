@@ -28,9 +28,14 @@
 
 
 
-### Haptic feedback on stiffness / Dexterous Hands
+### Haptic feedback on stiffness
 ---
 - [Haptic Stiffness Perception Using Hand Exoskeletons in Tactile Robotic Telemanipulation [ICRA'26]](https://arxiv.org/pdf/2412.02613)
+
+
+
+### Human-Robot Motion Mirroring 
+---
 
 
 
