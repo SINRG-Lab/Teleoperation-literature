@@ -5,6 +5,7 @@
 ---
 - *[DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control [ICRA'26]](https://arxiv.org/pdf/2607.05883)
 - *[Human Motion Intent Inferencing in Teleoperation Through a SINDy Paradigm [ICRA'26]](https://arxiv.org/pdf/2511.08377)
+    - [Their Lab](https://xzhanglab.mines.edu/people/)
 
 
 
