@@ -25,6 +25,7 @@
 ---
 - [An Anatomy-Aware Shared Control Approach for Assisted  Teleoperation of Lung Ultrasound Examinations [ICRA'26]](https://arxiv.org/pdf/2409.17395)
 - [Measurement and Potential Field-Based Patient Modelling for Model-Mediated Tele-ultrasound [ICRA'26]](https://arxiv.org/pdf/2509.15325)
+- [A Teleoperated Control for Robot-Aided Percutaneous Surgery: An Application to Needle Insertion in Nephrolithotomy](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11181145)
 
 
 
@@ -34,7 +35,13 @@
 
 
 
-### Human-Robot Motion Mirroring 
+### Dexterous Hands 
+---
+- [Learning to Design Soft Hands using Reward Models [ICRA'26]](https://arxiv.org/pdf/2510.17086)
+
+
+
+### Human-Robot Motion Mirroring
 ---
 
 
@@ -108,6 +115,12 @@
         - Solution:
             - Bilateral telemanipulation setup with kinesthetic haptic feedback using exoskeletal glove.
 
+    - [Learning to Design Soft Hands using Reward Models](https://arxiv.org/pdf/2510.17086)
+        - Limitation: 
+            - Current Robotic design and control requires extensive domain expertise.
+            - Engineers often rely on intuition or costly trai-and-error iterations.
+        - Solution:
+            - A framework for learning to design soft robotic hands using a reward model.
 
 
 - [IROS 2026 accepted teleop papers](https://2026.ieee-iros.org/program/paper-index/?q=teleoperation)
