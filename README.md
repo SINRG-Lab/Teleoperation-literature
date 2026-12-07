@@ -3,7 +3,8 @@
 
 ### Human-Robot Motion Retargeting
 ---
-- *[DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control](https://arxiv.org/pdf/2607.05883)
+- *[DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control [ICRA'26]](https://arxiv.org/pdf/2607.05883)
+- *[Human Motion Intent Inferencing in Teleoperation Through a SINDy Paradigm [ICRA'26]](https://arxiv.org/pdf/2511.08377)
 
 
 
@@ -129,11 +130,25 @@
             - Current hand teleoperation fail to provide adaptive grasping for diverse objects.
         - Solution:
             - A unified teleoperation system that enables efficient cross-platform retargeting while supporting adaptive grasping for dexterous manipulation.
-            
+
+    - [Human Motion Intent Inferencing in Teleoperation Through a SINDy Paradigm [ICRA'26]](https://arxiv.org/pdf/2511.08377)
+        - Challenges:
+            - operator's inconsistent motions
+            - lingering in a single pose
+            - erratic suboptimal behaviors
+            - transitions between goals
+        - Limitation:
+            - For discrete goal locations, probabilistic methods shortcut the inference via an inverse distance method to the nearest goals to disambiguate an operator intended goal state.
+            - existing methods do not account for discontinuous motion including sudden starts or hesitations.
+            - current intent inference methods often ignore subtle motion that can be strong indicators for a sudden change in intent
+            - determining the emergence of a new goal state is still an open problem within the intent inferencing field.
     
+
     - [A Teleoperated Control for Robot-Aided Percutaneous Surgery: An Application to Needle Insertion in Nephrolithotomy](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11181145)
         - Limitation:
         - Solution:
+
+
 
 
 
