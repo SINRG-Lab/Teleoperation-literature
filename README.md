@@ -9,7 +9,7 @@
 
 
 
-### Network condition induced synchronization mismatch
+### Network Conditions
 ---
 - [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality [SIGMETRICS'26]](https://dl.acm.org/doi/pdf/10.1145/3805643)
 - [Discrete Mode Decomposition Meets Shapley Value: Robust Signal Prediction in Tactile Internet [INFOCOM'26]](https://arxiv.org/pdf/2601.05323)
