@@ -11,7 +11,8 @@
 
 ### Network condition induced synchronization mismatch
 ---
-- [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality [ICRA'26]](https://dl.acm.org/doi/pdf/10.1145/3805643)
+- [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality [SIGMETRICS'26]](https://dl.acm.org/doi/pdf/10.1145/3805643)
+- [Discrete Mode Decomposition Meets Shapley Value: Robust Signal Prediction in Tactile Internet [INFOCOM'26]](https://arxiv.org/pdf/2601.05323)
 
 
 
@@ -182,3 +183,18 @@
             - Reconstruct delayed or missing information using sensing and prior information
             - Interpolate user motion gap on robot side; 
             - correct robot states, adjust robot commands based on user motion
+
+
+### IEEE INFOCOM
+---
+- [INFOCOM 2027](https://infocom2027.ieee-infocom.org/)
+    - deadline: 24 Jul 2026
+
+- [INFOCOM 2026 accepted teleop papers](https://infocom2026.ieee-infocom.org/accepted-paper-list-main-conference)
+    - [Discrete Mode Decomposition Meets Shapley Value: Robust Signal Prediction in Tactile Internet](https://arxiv.org/pdf/2601.05323)
+        - Limitation:
+            - When consistent real-time human control is temporarily not available, it is necessary to incorporate semiautonomous systems that can learn and predict the actions of both users and robots within short time windows.
+            - Existing edge intelligence solution rely on historical signals which faces challenges when the underlying signal distribution changes rapidly.
+        - Solution:
+            - Discrete Mode Decomposition (DMD) to decompose discrete signals in TI into fundamental components which enables to isolate and extract meaningful patterns or “modes” from a complex signal.
+            - Shapley Mode Value (SMV) quantitatively assesses the contribution of each mode to the overall prediction task which identifies the most informative components of the signal.
