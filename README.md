@@ -20,6 +20,8 @@
 ---
 - [Switchable Neural Teleoperation [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11696720)
 - [A Model Predictive Control Approach to Blending in Shared Control [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11695704)
+- [A Safety-Aware Shared Autonomy Framework with BarrierIK Using Control Barrier Functions [ICRA'26]](https://arxiv.org/pdf/2603.01705)
+    - [Their Lab](https://www.ias.informatik.tu-darmstadt.de/Research/Overview)
 
 
 
@@ -145,6 +147,14 @@
             - current intent inference methods often ignore subtle motion that can be strong indicators for a sudden change in intent
             - determining the emergence of a new goal state is still an open problem within the intent inferencing field.
     
+
+    - [A Safety-Aware Shared Autonomy Framework with BarrierIK Using Control Barrier Functions [ICRA'26]](https://arxiv.org/pdf/2603.01705)
+        - Limitation:
+            - Existing approaches treat safety as a soft constraint, which allows violations when task objectives dominate.
+            - modeling safety as an extra cost term can lead to conflicting behaviors and carries the risk of lowering user satisfaction.
+            - control barrier functions (CBFs) are designed to ensure forward invariance of safety sets (do not compromise between safety and task performance), but their application in shared control and shared autonomy remains limited.
+            - AIM: Strictly enforce feasibility and collision-free motion in high DOF manipulation tasks.
+
 
     - [A Teleoperated Control for Robot-Aided Percutaneous Surgery: An Application to Needle Insertion in Nephrolithotomy](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11181145)
         - Limitation:
