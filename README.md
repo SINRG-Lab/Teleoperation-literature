@@ -101,10 +101,10 @@
             - AIM: Strictly enforce feasibility and collision-free motion in high DOF manipulation tasks.
         - Limitation:
             - Treating safety as a hard constraint can induce detours: safety-smoothness trade-off
-            - Their implementation is discrete (they check commands every 10ms); they do not incorporate object velocity which means their safety polcy is conservative when obstables move.
-            - Their CBF design choise is fixed, not adapted to per-user or per-scene. (eg, gradually slow down or more aggressive break)
-            - Their CBF is step-wise approximation of the desired velocity based on (robot velocity/torque and operator's position command). It means the controller only consider the immediate movement toward the target, rather than the entire future trajectory.
-            
+            - Their implementation is discrete (they check commands every 10ms); they do not incorporate object velocity which means their safety policy is conservative when obstables move.
+            - Their CBF design choise is fixed, not adapted to per-user or per-scene. (eg, gradually slow down or get closer to the object but more aggressive break)
+            - Their CBF is step-wise approximation of the desired velocity based on robot velocity/torque and operator's position command. It means the controller only consider the immediate movement toward the target, rather than the entire future trajectory.
+
     
     - [PAPRLE (Plug-And-Play Robotic Limb Environment):A Modular Ecosystem for Robotic Limbs](https://arxiv.org/pdf/2507.05555)
         - Limitation: 
