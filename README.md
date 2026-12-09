@@ -1,16 +1,23 @@
 # <h1 align="center">Teleoperation Exploration</h1>
 
 
+### Network Conditions
+---
+- [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality [SIGMETRICS'26]](https://dl.acm.org/doi/pdf/10.1145/3805643)
+- [Discrete Mode Decomposition Meets Shapley Value: Robust Signal Prediction in Tactile Internet [INFOCOM'26]](https://arxiv.org/pdf/2601.05323)
+- [Measurement and Potential Field-Based Patient Modelling for Model-Mediated Tele-ultrasound [ICRA'26]](https://arxiv.org/pdf/2509.15325)
+
+
 ### Shared Autonomy: Balancing Human Control and Robot Intelligence
 ---
 - [A Safety-Aware Shared Autonomy Framework with BarrierIK Using Control Barrier Functions [ICRA'26]](https://arxiv.org/pdf/2603.01705)
     - [Their Lab](https://www.ias.informatik.tu-darmstadt.de/Research/Overview)
 
-- [A Shared Control Architecture for Vitreoretinal Surgery With Safety Guarantee Using Control Barrier Functions [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11358711)
-    - [Their Lab](https://metropolis.scienze.univr.it/research-fields/)
-
 - [Semi-Autonomous Teleoperation Using Differential Flatness of a Crane Robot for Aircraft In-Wing Inspection [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10857449)
     - [Their Lab](https://www.barc.uw.edu/)
+
+- [A Shared Control Architecture for Vitreoretinal Surgery With Safety Guarantee Using Control Barrier Functions [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11358711)
+    - [Their Lab](https://metropolis.scienze.univr.it/research-fields/)
 
 - [Switchable Neural Teleoperation [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11696720)
 - [A Model Predictive Control Approach to Blending in Shared Control [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11695704)
@@ -21,14 +28,6 @@
 - *[DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control [ICRA'26]](https://arxiv.org/pdf/2607.05883)
 - *[Human Motion Intent Inferencing in Teleoperation Through a SINDy Paradigm [ICRA'26]](https://arxiv.org/pdf/2511.08377)
     - [Their Lab](https://xzhanglab.mines.edu/people/)
-
-
-
-### Network Conditions
----
-- [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality [SIGMETRICS'26]](https://dl.acm.org/doi/pdf/10.1145/3805643)
-- [Discrete Mode Decomposition Meets Shapley Value: Robust Signal Prediction in Tactile Internet [INFOCOM'26]](https://arxiv.org/pdf/2601.05323)
-- [A Comprehensive Analysis of the Effects of Network Quality of Service on Robotic Telesurgery [ICRA'26]](https://arxiv.org/pdf/2603.06824)
 
 
 
@@ -60,7 +59,6 @@
 ### Telehealth
 ---
 - [An Anatomy-Aware Shared Control Approach for Assisted  Teleoperation of Lung Ultrasound Examinations [ICRA'26]](https://arxiv.org/pdf/2409.17395)
-- [Measurement and Potential Field-Based Patient Modelling for Model-Mediated Tele-ultrasound [ICRA'26]](https://arxiv.org/pdf/2509.15325)
 - [A Teleoperated Control for Robot-Aided Percutaneous Surgery: An Application to Needle Insertion in Nephrolithotomy [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11181145)
 
 
@@ -78,6 +76,43 @@
 
 
 
+### ACM SIGMETRICS 
+---
+- [SIGMETRICS 2027](https://www.sigmetrics.org/sigmetrics2027/)
+    - deadline: January 4, 2027 23:59 AoE (abstract registration)
+
+- [SIGMETRICS 2026 accepted teleop papers](https://www.sigmetrics.org/sigmetrics2026/accepted.html)
+    - [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality](https://dl.acm.org/doi/pdf/10.1145/3805643)
+        - Limitation: 
+            - Both sides wait for network updates to maintain states consistency
+                - Robot cannot move without receiving user poses
+                - XR cannot update without the robot’s feedback
+                - Every user action requires a complete round-trip communication
+            - Network delay, bandwidth fluctuation, missing and out-of-order packages slow or fail tasks
+                - Robot can’t keep up with user motion speed and complexity
+        - Solution:
+            - Dynamically adjusts the input sizes & contents based on observed latency; 
+            - Reconstruct delayed or missing information using sensing and prior information
+            - Interpolate user motion gap on robot side; 
+            - correct robot states, adjust robot commands based on user motion
+
+
+
+### IEEE INFOCOM
+---
+- [INFOCOM 2027](https://infocom2027.ieee-infocom.org/)
+    - deadline: 24 Jul 2026
+
+- [INFOCOM 2026 accepted teleop papers](https://infocom2026.ieee-infocom.org/accepted-paper-list-main-conference)
+    - [Discrete Mode Decomposition Meets Shapley Value: Robust Signal Prediction in Tactile Internet](https://arxiv.org/pdf/2601.05323)
+        - Limitation:
+            - When consistent real-time human control is temporarily not available, it is necessary to incorporate semiautonomous systems that can learn and predict the actions of both users and robots within short time windows.
+            - Existing edge intelligence solution rely on historical signals which faces challenges when the underlying signal distribution changes rapidly.
+        - Solution:
+            - Discrete Mode Decomposition (DMD) to decompose discrete signals in TI into fundamental components which enables to isolate and extract meaningful patterns or “modes” from a complex signal.
+            - Shapley Mode Value (SMV) quantitatively assesses the contribution of each mode to the overall prediction task which identifies the most informative components of the signal.
+
+
 
 ### IEEE RAS (Robotics & Automation Society)
 ---
@@ -90,7 +125,15 @@
 - [CASE 2027](https://2027.ieeecase.org/)
     - deadline: March 1, 2027 (full paper)
 
+
 - [ICRA 2026 accepted teleop papers](https://ras.papercept.net/conferences/conferences/ICRA26/program/ICRA26_KeywordIndexWeb.html#T)
+    - [Measurement and Potential Field-Based Patient Modelling for Model-Mediated Tele-ultrasound](https://arxiv.org/pdf/2509.15325)
+        - Limitation:
+            - Large time delay make direct haptic force feedback impractical
+            - Current Model-Mediated Teleop (MMT) did not capture spatial variations of the physical properties.
+        - Solution:
+            - MMT for abdominal ultrasound that incorporates measured position, forces, and torques to estimate different body stiffness.
+
     - [A Safety-Aware Shared Autonomy Framework with BarrierIK Using Control Barrier Functions [ICRA'26]](https://arxiv.org/pdf/2603.01705)
         - Problem:
             - Existing approaches treat safety as a soft constraint, which allows violations when task objectives dominate.
@@ -105,7 +148,29 @@
             - Their CBF design choise is fixed, not adapted to per-user or per-scene. (eg, gradually slow down or get closer to the object but more aggressive break)
             - Their CBF is step-wise approximation of the desired velocity based on robot velocity/torque and operator's position command. It means the controller only consider the immediate movement toward the target, rather than the entire future trajectory.
 
-    
+
+    - [Semi-Autonomous Teleoperation Using Differential Flatness of a Crane Robot for Aircraft In-Wing Inspection [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10857449)
+        - Challenges:
+            - Visual inspection of confined spaces such as aircraft wings is ergonomically challenging
+            - Human experts can be slow when inspect the space and try to avoid obstacles.
+        - Problem:
+            - Motion induced oscillations of the camera (unwanted cam swing) causing collision
+        - Gap:
+            - Novel crane robot for aircraft wing inspection.
+
+
+    - [DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control](https://arxiv.org/pdf/2607.05883)
+        - Problem:
+            - Generalization: existing retargeting methods typically rely on paired human–robot datasets to train supervised mapping models, adding a new robot platform requires the collection of additional paired data.
+            - Retargeting methods struggle to generalize across robot platforms
+            - Current hand teleoperation fail to provide adaptive grasping for diverse objects.
+        - Solution:
+            - A unified teleoperation system that enables efficient cross-platform retargeting while supporting adaptive grasping for dexterous manipulation.
+        - Gap: 
+            - Realtime performance is constrained by the pose estimation algorithm.
+            - Limited to upper body
+
+
     - [PAPRLE (Plug-And-Play Robotic Limb Environment):A Modular Ecosystem for Robotic Limbs](https://arxiv.org/pdf/2507.05555)
         - Limitation: 
             -  An arm suited for tabletop tasks is limited for reaching dishes in the sink and place it in the dishwasher.
@@ -148,12 +213,7 @@
             - Standardized I/O interfaces with automatic URDF  configuration tool enable plug-and-play teleoperation across robotic platforms.
             - Online trajectory generation using cubic spline interpolation.
     
-    - [Measurement and Potential Field-Based Patient Modelling for Model-Mediated Tele-ultrasound](https://arxiv.org/pdf/2509.15325)
-        - Limitation:
-            - Large time delay make direct haptic force feedback impractical
-            - Current Model-Mediated Teleop (MMT) did not capture spatial variations of the physical properties.
-        - Solution:
-            - MMT for abdominal ultrasound that incorporates measured position, forces, and torques to estimate different body stiffness.
+
 
     - [Haptic Stiffness Perception Using Hand Exoskeletons in Tactile Robotic Telemanipulation [ICRA'26]](https://arxiv.org/pdf/2412.02613)
         - **Mind-Blowing: Telemanipulation; perceiving the physical properties (determine if a tissue contains a tumor or strawberry is ripe)**
@@ -170,12 +230,7 @@
         - Solution:
             - A framework for learning to design soft robotic hands using a reward model.
     
-    - [DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control](https://arxiv.org/pdf/2607.05883)
-        - Limitation:
-            - Generalization: existing retargeting methods typically rely on paired human–robot datasets to train supervised mapping models, adding a new robot platform requires the collection of additional paired data.
-            - Current hand teleoperation fail to provide adaptive grasping for diverse objects.
-        - Solution:
-            - A unified teleoperation system that enables efficient cross-platform retargeting while supporting adaptive grasping for dexterous manipulation.
+
 
     - [Human Motion Intent Inferencing in Teleoperation Through a SINDy Paradigm [ICRA'26]](https://arxiv.org/pdf/2511.08377)
         - Challenges:
@@ -188,15 +243,6 @@
             - existing methods do not account for discontinuous motion including sudden starts or hesitations.
             - current intent inference methods often ignore subtle motion that can be strong indicators for a sudden change in intent
             - determining the emergence of a new goal state is still an open problem within the intent inferencing field.
-
-
-
-    - [Semi-Autonomous Teleoperation Using Differential Flatness of a Crane Robot for Aircraft In-Wing Inspection [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10857449)
-        - Challenges:
-            - Visual inspection of confined spaces such as aircraft wings is ergonomically challenging
-        - Limitation:
-            - Human experts can be slow when inspect the space and try to avoid obstacles.
-            - Motion induced oscillations of the camera.
 
 
     - [A Teleoperated Control for Robot-Aided Percutaneous Surgery: An Application to Needle Insertion in Nephrolithotomy](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11181145)
@@ -226,39 +272,3 @@
     - paper1
     - paper2
 
-
-
-### ACM SIGMETRICS 
----
-- [SIGMETRICS 2027](https://www.sigmetrics.org/sigmetrics2027/)
-    - deadline: January 4, 2027 23:59 AoE (abstract registration)
-
-- [SIGMETRICS 2026 accepted teleop papers](https://www.sigmetrics.org/sigmetrics2026/accepted.html)
-    - [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality](https://dl.acm.org/doi/pdf/10.1145/3805643)
-        - Limitation: 
-            - Both sides wait for network updates to maintain states consistency
-                - Robot cannot move without receiving user poses
-                - XR cannot update without the robot’s feedback
-                - Every user action requires a complete round-trip communication
-            - Network delay, bandwidth fluctuation, missing and out-of-order packages slow or fail tasks
-                - Robot can’t keep up with user motion speed and complexity
-        - Solution:
-            - Dynamically adjusts the input sizes & contents based on observed latency; 
-            - Reconstruct delayed or missing information using sensing and prior information
-            - Interpolate user motion gap on robot side; 
-            - correct robot states, adjust robot commands based on user motion
-
-
-### IEEE INFOCOM
----
-- [INFOCOM 2027](https://infocom2027.ieee-infocom.org/)
-    - deadline: 24 Jul 2026
-
-- [INFOCOM 2026 accepted teleop papers](https://infocom2026.ieee-infocom.org/accepted-paper-list-main-conference)
-    - [Discrete Mode Decomposition Meets Shapley Value: Robust Signal Prediction in Tactile Internet](https://arxiv.org/pdf/2601.05323)
-        - Limitation:
-            - When consistent real-time human control is temporarily not available, it is necessary to incorporate semiautonomous systems that can learn and predict the actions of both users and robots within short time windows.
-            - Existing edge intelligence solution rely on historical signals which faces challenges when the underlying signal distribution changes rapidly.
-        - Solution:
-            - Discrete Mode Decomposition (DMD) to decompose discrete signals in TI into fundamental components which enables to isolate and extract meaningful patterns or “modes” from a complex signal.
-            - Shapley Mode Value (SMV) quantitatively assesses the contribution of each mode to the overall prediction task which identifies the most informative components of the signal.
