@@ -1,6 +1,21 @@
 # <h1 align="center">Teleoperation Exploration</h1>
 
 
+### Shared Autonomy: Balancing Human Control and Robot Intelligence
+---
+- [Switchable Neural Teleoperation [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11696720)
+- [A Model Predictive Control Approach to Blending in Shared Control [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11695704)
+- [A Safety-Aware Shared Autonomy Framework with BarrierIK Using Control Barrier Functions [ICRA'26]](https://arxiv.org/pdf/2603.01705)
+    - [Their Lab](https://www.ias.informatik.tu-darmstadt.de/Research/Overview)
+
+- [A Shared Control Architecture for Vitreoretinal Surgery With Safety Guarantee Using Control Barrier Functions [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11358711)
+    - [Their Lab](https://metropolis.scienze.univr.it/research-fields/)
+
+- [Semi-Autonomous Teleoperation Using Differential Flatness of a Crane Robot for Aircraft In-Wing Inspection [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10857449)
+    - [Their Lab](https://www.barc.uw.edu/)
+
+
+
 ### Human-Robot Motion Retargeting
 ---
 - *[DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control [ICRA'26]](https://arxiv.org/pdf/2607.05883)
@@ -13,15 +28,6 @@
 ---
 - [MATER: Mutually Aware Framework for Teleoperated-robot with Extended Reality [SIGMETRICS'26]](https://dl.acm.org/doi/pdf/10.1145/3805643)
 - [Discrete Mode Decomposition Meets Shapley Value: Robust Signal Prediction in Tactile Internet [INFOCOM'26]](https://arxiv.org/pdf/2601.05323)
-
-
-
-### Shared Autonomy: Balancing Human Control and Robot Intelligence
----
-- [Switchable Neural Teleoperation [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11696720)
-- [A Model Predictive Control Approach to Blending in Shared Control [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11695704)
-- [A Safety-Aware Shared Autonomy Framework with BarrierIK Using Control Barrier Functions [ICRA'26]](https://arxiv.org/pdf/2603.01705)
-    - [Their Lab](https://www.ias.informatik.tu-darmstadt.de/Research/Overview)
 
 
 
@@ -49,6 +55,12 @@
 ### Dexterous Hands 
 ---
 - [Learning to Design Soft Hands using Reward Models [ICRA'26]](https://arxiv.org/pdf/2510.17086)
+
+
+### Ergonomics
+---
+- []()
+
 
 
 
@@ -156,11 +168,22 @@
             - AIM: Strictly enforce feasibility and collision-free motion in high DOF manipulation tasks.
 
 
+    - [Semi-Autonomous Teleoperation Using Differential Flatness of a Crane Robot for Aircraft In-Wing Inspection [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10857449)
+        - Challenges:
+            - Visual inspection of confined spaces such as aircraft wings is ergonomically challenging
+        - Limitation:
+            - Human experts can be slow when inspect the space and try to avoid obstacles.
+            - Motion induced oscillations of the camera.
+
+
     - [A Teleoperated Control for Robot-Aided Percutaneous Surgery: An Application to Needle Insertion in Nephrolithotomy](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11181145)
         - Limitation:
         - Solution:
 
 
+    - [A Shared Control Architecture for Vitreoretinal Surgery With Safety Guarantee Using Control Barrier Functions [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11358711)
+        - Limitation:
+        - Solution:
 
 
 
