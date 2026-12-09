@@ -3,8 +3,6 @@
 
 ### Shared Autonomy: Balancing Human Control and Robot Intelligence
 ---
-- [Switchable Neural Teleoperation [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11696720)
-- [A Model Predictive Control Approach to Blending in Shared Control [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11695704)
 - [A Safety-Aware Shared Autonomy Framework with BarrierIK Using Control Barrier Functions [ICRA'26]](https://arxiv.org/pdf/2603.01705)
     - [Their Lab](https://www.ias.informatik.tu-darmstadt.de/Research/Overview)
 
@@ -14,6 +12,8 @@
 - [Semi-Autonomous Teleoperation Using Differential Flatness of a Crane Robot for Aircraft In-Wing Inspection [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10857449)
     - [Their Lab](https://www.barc.uw.edu/)
 
+- [Switchable Neural Teleoperation [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11696720)
+- [A Model Predictive Control Approach to Blending in Shared Control [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11695704)
 
 
 ### Human-Robot Motion Retargeting
@@ -91,6 +91,21 @@
     - deadline: March 1, 2027 (full paper)
 
 - [ICRA 2026 accepted teleop papers](https://ras.papercept.net/conferences/conferences/ICRA26/program/ICRA26_KeywordIndexWeb.html#T)
+    - [A Safety-Aware Shared Autonomy Framework with BarrierIK Using Control Barrier Functions [ICRA'26]](https://arxiv.org/pdf/2603.01705)
+        - Problem:
+            - Existing approaches treat safety as a soft constraint, which allows violations when task objectives dominate.
+            - modeling safety as an extra cost term can lead to conflicting behaviors and carries the risk of lowering user satisfaction.
+            - After blending safe operator command, and safe autonomous command, the new command could be unsafe.
+        - Gap:
+            - Control Barrier functions treat safety as a hard constraint, and well-established in autonomous robot control, but their application in shared control and shared autonomy remains limited.
+            - AIM: Strictly enforce feasibility and collision-free motion in high DOF manipulation tasks.
+        - Limitation:
+            - Treating safety as a hard constraint can induce detours: safety-smoothness trade-off
+            - Their implementation is discrete (they check commands every 10ms); they do not incorporate object velocity which means their safety polcy is conservative when obstables move.
+            - Their CBF design choise is fixed, not adapted to per-user or per-scene. (eg, gradually slow down or more aggressive break)
+            - Their CBF is step-wise approximation of the desired velocity based on (robot velocity/torque and operator's position command). It means the controller only consider the immediate movement toward the target, rather than the entire future trajectory.
+            
+    
     - [PAPRLE (Plug-And-Play Robotic Limb Environment):A Modular Ecosystem for Robotic Limbs](https://arxiv.org/pdf/2507.05555)
         - Limitation: 
             -  An arm suited for tabletop tasks is limited for reaching dishes in the sink and place it in the dishwasher.
@@ -173,14 +188,7 @@
             - existing methods do not account for discontinuous motion including sudden starts or hesitations.
             - current intent inference methods often ignore subtle motion that can be strong indicators for a sudden change in intent
             - determining the emergence of a new goal state is still an open problem within the intent inferencing field.
-    
 
-    - [A Safety-Aware Shared Autonomy Framework with BarrierIK Using Control Barrier Functions [ICRA'26]](https://arxiv.org/pdf/2603.01705)
-        - Limitation:
-            - Existing approaches treat safety as a soft constraint, which allows violations when task objectives dominate.
-            - modeling safety as an extra cost term can lead to conflicting behaviors and carries the risk of lowering user satisfaction.
-            - control barrier functions (CBFs) are designed to ensure forward invariance of safety sets (do not compromise between safety and task performance), but their application in shared control and shared autonomy remains limited.
-            - AIM: Strictly enforce feasibility and collision-free motion in high DOF manipulation tasks.
 
 
     - [Semi-Autonomous Teleoperation Using Differential Flatness of a Crane Robot for Aircraft In-Wing Inspection [ICRA'26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10857449)
